@@ -1,4 +1,11 @@
 # Tan-Tupac
+## Table of Contents
+- [About](#about)
+- [Members](#members)
+- [Tools We Use](#tools-we-use)
+- [Meeting Schedule](#meeting-schedule)
+- [Contact](#contact)
+- [Learning Goals](#learning-goals)
 ## About
 This project is for Computer Science 3, Potassium, under Sir Kyle Enorio.
 We are Grade 9 scholars from Potassium collaborating on Git workflows.
