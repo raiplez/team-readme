@@ -7,6 +7,10 @@ We are Grade 9 scholars from Potassium collaborating on Git workflows.
 | --- | --- | --- |
 | Janine B. Tupac | Student A / Repo Owner | [raiplez](https://github.com/raiplez) |
 | Larichie E. Tan | Student B / Collaborator | [letan30-creator](https://github.com/letan30-creator) |
+## Tools We Use
+- GitHub
+- Visual Studio Code
+- Discord
 ## Meeting Schedule
 | Day | Time |
 | --- | --- |
