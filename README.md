@@ -11,6 +11,11 @@ We are Grade 9 scholars from Potassium collaborating on Git workflows.
 - GitHub
 - Visual Studio Code
 - Discord
+## Meeting Schedule
+| Day | Time |
+| --- | --- |
+| Monday | 4:00 PM - 5:00 PM |
+| Thursday | 4:00 PM - 5:00 PM |
 ## Contact
 Ask us questions through the Issues tab.
 ## Learning Goals
