@@ -7,6 +7,11 @@ We are Grade 9 scholars from Potassium collaborating on Git workflows.
 | --- | --- | --- |
 | Janine B. Tupac | Student A / Repo Owner | [raiplez](https://github.com/raiplez) |
 | Larichie E. Tan | Student B / Collaborator | [letan30-creator](https://github.com/letan30-creator) |
+## Meeting Schedule
+| Day | Time |
+| --- | --- |
+| Monday | 4:00 PM - 5:00 PM |
+| Thursday | 4:00 PM - 5:00 PM |
 ## Contact
 Ask us questions through the Issues tab.
 ## Learning Goals
