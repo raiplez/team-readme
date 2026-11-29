@@ -1,6 +1,6 @@
 # Tan-Tupac
 ## About
-This repository is for our branching and merge conflict activity.
+This project is for Computer Science 3, Potassium, under Sir Kyle Enorio.
 ## Members
 | Name | Role | GitHub Username |
 | --- | --- | --- |
