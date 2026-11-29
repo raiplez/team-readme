@@ -1,6 +1,6 @@
 # Tan-Tupac
 ## About
-This repository is for our branching and merge conflict activity.
+We are Grade 9 scholars from Potassium collaborating on Git workflows.
 ## Members
 | Name | Role | GitHub Username |
 | --- | --- | --- |
