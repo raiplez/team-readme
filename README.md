@@ -1,5 +1,6 @@
 # Tan-Tupac
 ## About
+This project is for Computer Science 3, Potassium, under Sir Kyle Enorio.
 We are Grade 9 scholars from Potassium collaborating on Git workflows.
 ## Members
 | Name | Role | GitHub Username |
